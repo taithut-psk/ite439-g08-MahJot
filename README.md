@@ -1,4 +1,4 @@
-# [ชื่อแอป] · ITE439 · กลุ่ม [Gxx]
+# [หมาจด (MahJot)] · ITE439 · กลุ่ม [G08]
 
 แอปมือถือจดรายรับรายจ่ายของบ้าน ตั้งงบรายหมวด และดูสรุปรายเดือน
 
@@ -7,10 +7,10 @@
 
 ## สมาชิก
 
-ไททัศน์ พงศ์สกุล 2413110798 Leader 
-ชัยพร เจริญสุข 2413110863 UI Developer 
-ชานนท์ กานสนธิ์ 2413110939 QA & AI Log Owner  
-พันธ์ธวัช ชัยศรี 2413111044 Data Developer 
+ไททัศน์ พงศ์สกุล 2413110798 Leader<br>
+ชัยพร เจริญสุข 2413110863 UI Developer<br>
+ชานนท์ กานสนธิ์ 2413110939 QA & AI Log Owner<br> 
+พันธ์ธวัช ชัยศรี 2413111044 Data Developer<br>
 วีรภัทร อนุโรจน์ 2413110962 Member (ทั่วไป) 
 
 
@@ -129,7 +129,7 @@ isValidAmount(amount)               -> true / false
 
 ```bash
 # ตัวอย่าง
-git clone https://github.com/[ชื่อผู้ใช้]/ite439-gxx-[ชื่อแอป].git
-cd ite439-gxx-[ชื่อแอป]
+git clone https://github.com/taithut-psk/ite439-g08-MahJot.git
+cd ite439-g08-MahJot
 # ติดตั้ง dependency และรันแอป: [คำสั่ง]
 ```
